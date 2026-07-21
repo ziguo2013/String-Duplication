@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "string-duplication",
+	"version": "${version}",
+	"name": "String Duplication",
+	"description": "Reintroduced the fixed string duper bug",
+	"authors": [
+		"ziguo2013"
+	],
+	"license": "MIT",
+	"icon": "assets/string-duplication/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"ziguo.string_duplication.StringDuplication"
+		]
+	},
+	"mixins": [
+		"string-duplication.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

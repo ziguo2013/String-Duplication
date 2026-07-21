@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "ziguo.string_duplication.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"MixinFlowingFluid_StringDuplication",
+		"MixinServerPlayerGameMode_StringDuplication"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
