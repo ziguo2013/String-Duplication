@@ -1,0 +1,31 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:stone": 5,
+      "minecraft:oak_trapdoor": 2,
+      "minecraft:water_bucket": 2,
+      "minecraft:lever": 1,
+      "minecraft:string": 2,
+      "minecraft:tripwire_hook": 2
+    },
+    "minecraft:picked_up": {
+      "minecraft:string": 6
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 2155,
+      "minecraft:walk_one_cm": 993,
+      "minecraft:total_world_time": 2405,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 1295,
+      "minecraft:crouch_one_cm": 1361,
+      "minecraft:sneak_time": 341,
+      "minecraft:play_time": 2155,
+      "minecraft:time_since_death": 2155,
+      "minecraft:drop": 7
+    },
+    "minecraft:dropped": {
+      "minecraft:string": 7
+    }
+  },
+  "DataVersion": 4671
+}

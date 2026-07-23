@@ -27,7 +27,7 @@ public class StringDuplication implements ModInitializer {
 	private static void registerCommand(CommandDispatcher<CommandSourceStack> dispatcher) {
 		dispatcher.register(
 			Commands.literal("StringDuplication")
-				.requires(source -> source.hasPermission(2))
+				.requires(Commands.hasPermission(Commands.LEVEL_GAMEMASTERS))
 				.then(Commands.literal("true").executes(ctx -> {
 					enabled = true;
 					ctx.getSource().sendSuccess(() -> Component.literal("String duplication enabled"), true);
